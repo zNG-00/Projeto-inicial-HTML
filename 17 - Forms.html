@@ -1,0 +1,36 @@
+<!-- FORMS
+    Capturar dados de entrada
+    Input -> Entrada
+    
+    Action -> define para qual url será enviado os dados, vazio envia para mesma url
+    Method
+        GET -> Dados visiveis na URL
+        POST -> Dados enviados sem aparecer na URL
+-->
+
+<form action="" method="post" enctype="multipart/form-data">
+    <h1>Digite o seu endereço</h1>
+    <label>
+        Rua:
+        <input type="text" name="rua" autocomplete="street-address" />
+    </label>
+
+    <label>
+        Número:
+        <input type="number" name="numero" autocomplete="address-line3" />
+    </label>
+
+    <label>
+        E-mail:
+        <input type="email" name="email" autocomplete="email" />
+    </label>
+
+    <label>
+        Foto:
+        <input type="file" name="arquivo" />
+    </label>
+
+    <button type="submit">Enviar Dados</button>
+    <button type="reset">Reset</button>
+
+</form>
